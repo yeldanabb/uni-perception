@@ -1,0 +1,7 @@
+pandas
+openpyxl
+python-dotenv
+playwright
+TikTokApi
+pyktok
+jupyter
